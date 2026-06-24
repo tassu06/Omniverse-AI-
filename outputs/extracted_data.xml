@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ClaimsLedger>
+    <Patient name="Priya Sen" type="PHYSICAL_THERAPY">
+        <Record cpt="97161" charge="10000.00"/>
+        <Record cpt="97110" charge="20000.00"/>
+        <NetOutOfPocket>12000.00</NetOutOfPocket>
+    </Patient>
+    <Patient name="Aarav Sen" type="SURGICAL">
+        <Record cpt="29888" charge="350000.00"/>
+        <Record cpt="29881" charge="100000.00"/>
+        <NetOutOfPocket>20000.00</NetOutOfPocket>
+    </Patient>
+</ClaimsLedger>

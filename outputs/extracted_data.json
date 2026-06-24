@@ -1,0 +1,44 @@
+{
+    "document_metadata": {
+        "project_engine": "DuCO-Agent AI Platform",
+        "currency_context": "INR"
+    },
+    "patient_profiles": {
+        "priya_sen": {
+            "account_classification": "PHYSICAL_THERAPY_CLAIM",
+            "itemized_billing_records": [
+                {
+                    "cpt_code": "97161",
+                    "procedure": "PT Evaluation",
+                    "gross_charge": 10000.0
+                },
+                {
+                    "cpt_code": "97110",
+                    "procedure": "Therapeutic Exercise",
+                    "gross_charge": 20000.0
+                }
+            ],
+            "coordination_ledger": {
+                "optimized_patient_net_out_of_pocket": 12000.0
+            }
+        },
+        "aarav_sen": {
+            "account_classification": "RECONSTRUCTIVE_SURGICAL_CLAIM",
+            "itemized_billing_records": [
+                {
+                    "cpt_code": "29888",
+                    "procedure": "ACL Reconstruction",
+                    "gross_charge": 350000.0
+                },
+                {
+                    "cpt_code": "29881",
+                    "procedure": "Knee Arthroscopy",
+                    "gross_charge": 100000.0
+                }
+            ],
+            "coordination_ledger": {
+                "optimized_patient_net_out_of_pocket": 20000.0
+            }
+        }
+    }
+}
